@@ -42,7 +42,7 @@ export default function HowItWorksSection() {
               <CalendarCheck className="w-8 h-8 text-aqui-blue" />
             </div>
             <h3 className="font-bold text-xl text-aqui-blue mb-2">2. Agende com segurança</h3>
-            <p className="text-gray-700">Informe data e endereço. Nós encontramos o profissional ideal.</p>
+            <p className="text-gray-700">Informe data e endereço. Nós direcionamos um profissional ideal para vc.</p>
           </motion.div>
           <motion.div
             className="text-center p-6 rounded-lg shadow-md border-l-4 border-l-aqui-orange"

@@ -160,6 +160,11 @@ export default function AquiResolvePage() {
         </div>
       </motion.section>
 
+      {/* Services Section (Lazy Loaded) */}
+      <Suspense fallback={<div className="py-16 text-center">Carregando serviços...</div>}>
+        <ServicesSection />
+      </Suspense>
+
       {/* How It Works Section (Lazy Loaded) */}
       <Suspense fallback={<div className="py-16 text-center">Carregando...</div>}>
         <HowItWorksSection />
@@ -214,11 +219,6 @@ export default function AquiResolvePage() {
           </motion.div>
         </div>
       </motion.div>
-
-      {/* Services Section (Lazy Loaded) */}
-      <Suspense fallback={<div className="py-16 text-center">Carregando serviços...</div>}>
-        <ServicesSection />
-      </Suspense>
 
       {/* Testimonials Section (Lazy Loaded) */}
       <Suspense fallback={<div className="py-16 text-center">Carregando depoimentos...</div>}>
